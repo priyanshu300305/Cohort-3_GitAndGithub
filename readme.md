@@ -1,4 +1,4 @@
-git config --global user.name "Ritik Rajput"
+git config --global user.name "Priyanshu Kumar"
 
 git config --global user.email "example@gmail.com"
 
